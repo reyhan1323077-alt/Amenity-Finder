@@ -1,0 +1,6 @@
+{
+  "name": "Amenity Finder",
+  "description": "An interactive public access facility navigator to find restrooms, drinking fountains, and other amenities with accessibility filters, maps, and community reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
